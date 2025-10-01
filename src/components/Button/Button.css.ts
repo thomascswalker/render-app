@@ -1,5 +1,6 @@
 import { style } from "@vanilla-extract/css";
 import { semanticColors } from "../private/colors";
+import { defaultHeight } from "../private/constants";
 
 export const button = style({
   alignContent: "center",
@@ -12,6 +13,8 @@ export const button = style({
   padding: "8px",
   textAlign: "center",
   width: "fit-content",
+  display: 'flex',
+  height: defaultHeight,
 
   ":hover": {
     cursor: "pointer",
